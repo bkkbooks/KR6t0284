@@ -1,0 +1,111 @@
+canonical_identifier: bkk:krp/KR6t0284/v1
+canonical_location: https://kanripo.org/bkk/KR6t0284/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0284_001.yaml, hash: 'sha256:44442d379a4dc3419bebc6600fdd1b066b715fc46f641b1a35ce43027c6530a6'}
+  - {seq: 2, filename: KR6t0284_002.yaml, hash: 'sha256:217aedb9778b0cdcba9d5c1e79fe67fc0c0ce998c2bb81b9ba5137b82d9c37ef'}
+  - {seq: 3, filename: KR6t0284_003.yaml, hash: 'sha256:9367aed35304ffd0e01b3c7068d1c0d690b818feb0e2673f7a26e4ef9df9eef3'}
+  - {seq: 4, filename: KR6t0284_004.yaml, hash: 'sha256:37edd15ed58b1b1f08644d09d3ee72c32f9f95776e77d4eabf92ca59e938c8f1'}
+  - {seq: 5, filename: KR6t0284_005.yaml, hash: 'sha256:e358d845af977e055074f9940cec8eae1c769e067cb8355ae4b5b6965574e7b8'}
+  - {seq: 6, filename: KR6t0284_006.yaml, hash: 'sha256:bdec0e92c8f0b050b5476d963ffdf9123f54d7861daac67dbee74f93e7bb69d7'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0284_001.markers.yaml, hash: 'sha256:1cf92369b7b92afbfa6e7773de9da2c96be2b3c4edd92580cd16e1693106afc9'}
+  - {seq: 2, role: markers, filename: assets/KR6t0284_002.markers.yaml, hash: 'sha256:0e28d523ffc143aff22c9e4826f4b9c3bdccbb597443148cea7c14d47d447484'}
+  - {seq: 3, role: markers, filename: assets/KR6t0284_003.markers.yaml, hash: 'sha256:3b1df8695cd993e23c6893b1ac92e6e59a69abce9079273ead4426c92004a924'}
+  - {seq: 4, role: markers, filename: assets/KR6t0284_004.markers.yaml, hash: 'sha256:0d6a6cbea5d0e63cbfdab2f3a0d747b64854536b12dcf7df33bb72367cdbbb7b'}
+  - {seq: 5, role: markers, filename: assets/KR6t0284_005.markers.yaml, hash: 'sha256:691f241db399c25bc99f32fed06f1108741dcb5faf21ca5566573b310378ca35'}
+  - {seq: 6, role: markers, filename: assets/KR6t0284_006.markers.yaml, hash: 'sha256:26d0f6a711fa69fae641ea00fa63fd06f60e263231f8e6b82d36ce83323a3c8e'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 2184
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 12875
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 11413
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 13876
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 10809
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 18231
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6t0284_T_006-0670b06.h.6
+    span:
+    - body
+    - 0
+    - 18231
+  label: 諸回向清規式卷第五
+  type: section
+  level: 2
+metadata:
+  title: 諸囘[var. 廻]向清規
+  identifiers:
+    krp: KR6t0284
+    canon: T
+    vol: '81'
+    'no': '2578'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0284.xml
+  edition:
+    short: bkk
+hash: sha256:7804fd76c4b28f1c9572b9ddff26e9f74975c2298a482fa4719e14875cd01516
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
