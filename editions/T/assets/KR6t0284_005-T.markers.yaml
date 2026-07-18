@@ -244,6 +244,7 @@ markers:
   - {type: punctuation, offset: 842, content: ○, id: ''}
   - {type: line-break, offset: 848, content: '', id: T_0660a25}
   - {type: punctuation, offset: 848, content: ▲, id: ''}
+  - {type: 'voice:problem', offset: 848, length: 15, id: KR6t0284_T_005-bkkvprob1, source: parens, bucket: body, code: expected-close, message: 'expected '')'' after ''▲'' at offset 848, got ''▲'' at offset 863'}
   - {type: indent, offset: 851, content: 　, id: ''}
   - {type: indent, offset: 853, content: 　, id: ''}
   - {type: indent, offset: 855, content: 　, id: ''}
@@ -4019,4 +4020,4 @@ markers:
   - {type: indent, offset: 10797, content: 　, id: ''}
   - {type: line-break, offset: 10799, content: '', id: T_0670b05}
   back: []
-hash: sha256:7edbf883235f1aaf256132fa6ef773663f40079e9aa915092f26bdb613ce99ae
+hash: sha256:f9f41059784b40a212bf7e866d5ab75e4993a48c597f5454424ce1700ff29d7a

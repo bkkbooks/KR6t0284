@@ -16,7 +16,7 @@ assets:
   - {seq: 2, role: markers, filename: assets/KR6t0284_002-T.markers.yaml, hash: 'sha256:88a9dedda9eb1901f06280c64fc5b05225e57dff401fb6d17d06b682e05400d6'}
   - {seq: 3, role: markers, filename: assets/KR6t0284_003-T.markers.yaml, hash: 'sha256:090e1d127664a2be26b82718f09bb6e637887e0225759797a332ba2e16484e9e'}
   - {seq: 4, role: markers, filename: assets/KR6t0284_004-T.markers.yaml, hash: 'sha256:ff88d6ae3d58efc9e10fdfe4e1945916ceda0ff7faad880da86395cf452ff2cd'}
-  - {seq: 5, role: markers, filename: assets/KR6t0284_005-T.markers.yaml, hash: 'sha256:7edbf883235f1aaf256132fa6ef773663f40079e9aa915092f26bdb613ce99ae'}
+  - {seq: 5, role: markers, filename: assets/KR6t0284_005-T.markers.yaml, hash: 'sha256:f9f41059784b40a212bf7e866d5ab75e4993a48c597f5454424ce1700ff29d7a'}
   - {seq: 6, role: markers, filename: assets/KR6t0284_006-T.markers.yaml, hash: 'sha256:04ca92f4cf36eb9fe153298c5e404d68f6198f76b9c32aed33bda18d31c09f8c'}
 table_of_contents:
 - ref:
@@ -103,4 +103,4 @@ metadata:
     path: data/tls/KR6t0284.xml
   edition:
     short: T
-hash: sha256:1966201352b1a8c6bb3be360dd0c20d699b0a6bd383847a1222e29a37a2d9f35
+hash: sha256:f0d46594c6aac9cf59d3047a6086792b914ff689ccfd108ddb5ef39282d27a13

@@ -267,6 +267,7 @@ markers:
   - {type: punctuation, offset: 842, content: ○, id: ''}
   - {type: line-break, offset: 848, content: '', id: T_0660a25}
   - {type: punctuation, offset: 848, content: ▲, id: ''}
+  - {type: 'voice:problem', offset: 848, length: 15, id: KR6t0284_bkk_005-bkkvprob1, source: parens, bucket: body, code: expected-close, message: 'expected '')'' after ''▲'' at offset 848, got ''▲'' at offset 863'}
   - {type: indent, offset: 851, content: 　, id: ''}
   - {type: substitution, offset: 851, original: 掛, replacement: 挂, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16851}}
   - {type: substitution, offset: 852, original: 眞, replacement: 真, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19545}}
@@ -4323,4 +4324,4 @@ markers:
   - {type: indent, offset: 10797, content: 　, id: ''}
   - {type: line-break, offset: 10799, content: '', id: T_0670b05}
   back: []
-hash: sha256:691f241db399c25bc99f32fed06f1108741dcb5faf21ca5566573b310378ca35
+hash: sha256:43fbda79e32993e3414667bdaf8f15473ea96408743e4502303010882fa5e560
